@@ -1,13 +1,16 @@
 import React from 'react'
 import './App.css'
 
-import GlobalStyle from './styles'
+import { GlobalStyle, Container } from './styles'
+import Header from './components/Header'
 
 function App() {
   return (
     <>
       <GlobalStyle />
-      <div className="App">ola mubdi</div>
+      <Container>
+        <Header />
+      </Container>
     </>
   )
 }
