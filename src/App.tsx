@@ -1,16 +1,15 @@
-import React from 'react'
-import './App.css'
-
-import { GlobalStyle, Container } from './styles'
+import Banner from './components/Banner'
 import Header from './components/Header'
+import { GlobalCss } from './styles'
 
 function App() {
   return (
     <>
-      <GlobalStyle />
-      <Container>
+      <GlobalCss />
+      <div className="container">
         <Header />
-      </Container>
+      </div>
+      <Banner />
     </>
   )
 }
